@@ -5,7 +5,7 @@
 |3    |Should place chocolate gently   |
 
 
-|Sl no|Functions from Designer Perspective|
+|Sl no| Functions from Designer Perspective|
 |-----|-----------------------------------|
 |1|Pick the chocolate |
 |2|Hold the chocolate|
