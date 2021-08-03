@@ -47,4 +47,4 @@ And for many other applications.
 * One-time investment.
 * Low maintenance.
 
-> The above-mentioned information is the best of our basic knowledge.
+> The above-mentioned information is to the best of our basic knowledge.
