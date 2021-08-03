@@ -11,7 +11,7 @@ Guide: RADHIKA AMASHI
 # _**INTRODUCTION OF PICK AND PLACE ROBOT**_
 
 ## Introduction:-
-The pick and place robots are kind a handy in this present day world, and so they even play a major role in our present day world.
+The pick and place robots are kind of handy in this present-day world, and so they even play a major role in our present-day world.
 
 
 
@@ -41,11 +41,10 @@ And for many other applications.
 * Provide good ROI[Return On Investment] to manufacturers.
 * Increase productivity.
 * Greater accuracy.
-* Strain-less work. 
+* Strainless work. 
 * Flexibility to accommodate multiple product changes.
 * Safety.
-* One time investment.
+* One-time investment.
 * Low maintenance.
 
-
-
+> The above-mentioned information is the best of our basic knowledge.
